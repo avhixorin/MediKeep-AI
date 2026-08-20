@@ -23,7 +23,7 @@ SCHEMA = types.Tool(
             "query": {"type": "string", "description": "What to search for, e.g. 'blood test results'"},
             "documentType": {
                 "type": "string",
-                "enum": ["PRESCRIPTION", "BLOOD_REPORT", "ECG_REPORT", "XRAY_REPORT", "OTHER"],
+                "enum": ["PRESCRIPTION", "BLOOD_REPORT", "ECG_REPORT", "XRAY_REPORT", "SONOGRAPHY_REPORT", "OTHER"],
                 "description": "Optional: restrict to one document type",
             },
             "limit": {"type": "integer", "description": "Max results to return (default 6, max 10)"},

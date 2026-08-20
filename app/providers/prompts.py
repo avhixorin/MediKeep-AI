@@ -11,13 +11,14 @@ logger = logging.getLogger(__name__)
 
 CLASSIFICATION_PROMPT = """You are classifying a medical document into exactly one category.
 
-Categories: PRESCRIPTION, BLOOD_REPORT, ECG_REPORT, XRAY_REPORT, OTHER
+Categories: PRESCRIPTION, BLOOD_REPORT, ECG_REPORT, XRAY_REPORT, SONOGRAPHY_REPORT, OTHER
 
 Rules:
 - PRESCRIPTION: a doctor's prescription listing medicines/dosages.
 - BLOOD_REPORT: a laboratory blood test report with parameters/values.
 - ECG_REPORT: an electrocardiogram report.
-- XRAY_REPORT: an X-ray or other radiology imaging report.
+- XRAY_REPORT: an X-ray (radiograph) imaging report, e.g. a chest or limb X-ray.
+- SONOGRAPHY_REPORT: an ultrasound/sonography imaging report (abdomen, pelvis, obstetric, thyroid, etc.) — this includes sonograms and ultrasonography reports, which use sound waves and are NOT X-rays.
 - OTHER: anything that does not clearly match the above.
 - If uncertain, choose OTHER rather than guessing.
 

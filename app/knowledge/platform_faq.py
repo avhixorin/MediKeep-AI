@@ -45,11 +45,11 @@ FAQ_ENTRIES = [
     },
     {
         "id": "document-types",
-        "keywords": ["type", "prescription", "blood", "ecg", "xray", "x-ray", "classify"],
+        "keywords": ["type", "prescription", "blood", "ecg", "xray", "x-ray", "sono", "ultrasound", "classify"],
         "answer": (
             "Uploaded documents are automatically classified into one of: Prescription, Blood Report, "
-            "ECG Report, X-Ray Report, or Other, based on their content — you don't need to tag them "
-            "yourself."
+            "ECG Report, X-Ray Report, Sonography Report, or Other, based on their content — you don't "
+            "need to tag them yourself."
         ),
     },
 ]

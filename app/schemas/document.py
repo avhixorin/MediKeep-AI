@@ -8,6 +8,7 @@ class DocumentType(str, Enum):
     BLOOD_REPORT = "BLOOD_REPORT"
     ECG_REPORT = "ECG_REPORT"
     XRAY_REPORT = "XRAY_REPORT"
+    SONOGRAPHY_REPORT = "SONOGRAPHY_REPORT"
     OTHER = "OTHER"
 
 
@@ -55,6 +56,14 @@ class XrayReportData(BaseModel):
     impression: str | None = None
 
 
+class SonographyReportData(BaseModel):
+    patient: str | None = None
+    date: str | None = None
+    bodyPart: str | None = None
+    findings: str | None = None
+    impression: str | None = None
+
+
 class OtherDocumentData(BaseModel):
     title: str | None = None
     date: str | None = None
@@ -69,5 +78,6 @@ EXTRACTION_SCHEMAS: dict[DocumentType, type[BaseModel]] = {
     DocumentType.BLOOD_REPORT: BloodReportData,
     DocumentType.ECG_REPORT: EcgReportData,
     DocumentType.XRAY_REPORT: XrayReportData,
+    DocumentType.SONOGRAPHY_REPORT: SonographyReportData,
     DocumentType.OTHER: OtherDocumentData,
 }
